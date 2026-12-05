@@ -1,0 +1,41 @@
+{
+  "name": "web-sec-check",
+  "version": "0.1.0",
+  "description": "Scan JavaScript and TypeScript web and API projects for common security gaps.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "web-sec-check": "src/cli.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "scan": "bun src/cli.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vietbenduong2-cmd/web-sec-check.git"
+  },
+  "keywords": [
+    "security",
+    "sast",
+    "lint",
+    "ssrf",
+    "command-injection",
+    "secrets",
+    "cookies",
+    "bun"
+  ],
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}
